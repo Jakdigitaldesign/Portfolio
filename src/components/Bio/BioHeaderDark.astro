@@ -1,8 +1,6 @@
 ---
 import type { ImageMetadata } from 'astro';
 import img3 from "../../assets/biohero5.webp";
-import img1 from "../../assets/biohero1.webp";
-import img2 from "../../assets/biohero4.webp";
 
 export interface SocialLink {
   platform:
@@ -80,8 +78,6 @@ const logoSrc = typeof logoImg === 'string' ? logoImg : logoImg?.src;
 const singleCoverSrc = typeof coverImg === 'string' ? coverImg : coverImg?.src;
 
 const defaultTechCovers: string[] = [
-  img1.src,
-  img2.src,
   img3.src
 ];
 
